@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Philadelphia Eagles News</title>
+    <link rel="stylesheet" href="static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Daily Brief</p>
+          <h1>Philadelphia Eagles News</h1>
+        </div>
+        <button id="collect" type="button">Collect Now</button>
+      </header>
+
+      <section class="status" id="status">Loading saved news...</section>
+
+      <section class="filters" aria-label="Filters">
+        <button class="filter active" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="roster" type="button">Roster</button>
+        <button class="filter" data-filter="draft" type="button">Draft</button>
+        <button class="filter" data-filter="schedule" type="button">Schedule</button>
+        <button class="filter" data-filter="trade" type="button">Trade</button>
+        <button class="filter" data-filter="analysis" type="button">Analysis</button>
+      </section>
+
+      <section class="news-list" id="news"></section>
+    </main>
+
+    <script src="static/app.js"></script>
+  </body>
+</html>

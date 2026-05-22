@@ -1,0 +1,52 @@
+{
+  "team": "Philadelphia Eagles",
+  "keywords": [
+    "Philadelphia Eagles",
+    "Eagles",
+    "Jalen Hurts",
+    "Saquon Barkley",
+    "A.J. Brown",
+    "AJ Brown",
+    "DeVonta Smith",
+    "Nick Sirianni",
+    "Howie Roseman",
+    "Vic Fangio"
+  ],
+  "sources": [
+    {
+      "name": "Eagles Official News",
+      "type": "html",
+      "url": "https://www.philadelphiaeagles.com/news/",
+      "base_url": "https://www.philadelphiaeagles.com",
+      "include_url_contains": ["/news/"],
+      "max_items": 25
+    },
+    {
+      "name": "Eagles Draft Central",
+      "type": "html",
+      "url": "https://www.philadelphiaeagles.com/draftcentral/",
+      "base_url": "https://www.philadelphiaeagles.com",
+      "include_url_contains": ["/news/", "/draftcentral/"],
+      "max_items": 20
+    },
+    {
+      "name": "Google News",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=%22Philadelphia%20Eagles%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "max_items": 30
+    },
+    {
+      "name": "Bleeding Green Nation",
+      "type": "rss",
+      "url": "https://www.bleedinggreennation.com/rss/index.xml",
+      "max_items": 25
+    },
+    {
+      "name": "ESPN NFL",
+      "type": "rss",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "filter_keywords": true,
+      "max_items": 20
+    }
+  ]
+}
